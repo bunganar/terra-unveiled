@@ -12,6 +12,7 @@ Inputs in the episode folder:
          "r:renders/x.mp4" -> a finished 3D/Remotion clip (slowed down to at most 1.6x, then holds last frame)
          "r:renders/x.mp4@12.5" -> same clip from 12.5 s (a render shared by several beats; no slow-down)
          "ph:words"     -> placeholder card (missing footage / missing 3D shot)
+      cta (optional): 1 = subscribe banner over this beat (tools/assets/subscribe_cta.webm + click.wav)
       text (optional): ["lower", label, sub] lower third | ["date", text] | ["title", text] | ["quote", text, who]
   edit/music.json    optional: [{"from": "B1", "file": "music/x.mp3", "db": -24}, ...] music bed, one cue per act,
                      looped to the next cue, 3 s crossfades, ducked under the voiceover.
@@ -44,6 +45,9 @@ else:  # Linux (Colab notebook B): Liberation Sans, same metrics family as Arial
     BOLD = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
     REG = "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
 TEAL, SEPIA = "0x35d6d0", "0xc9a26b"
+ASSETS = Path(__file__).resolve().parent / "assets"
+CTA_WEBM, CTA_CLICK = ASSETS / "subscribe_cta.webm", ASSETS / "click.wav"   # beats with "cta": 1 in plan.json ([CTA] in script.md)
+CTA_AT, CTA_CLICKS = 0.6, [1.4, 2.4]   # banner start in the beat; click times inside the banner (SubscribeCTA.tsx CLICKS)
 
 # Video encoder for segments: NVENC on the GPU when ffmpeg has it (about 4x faster than x264 on the GTX 1650),
 # x264 otherwise. ROUGHCUT_CPU=1 forces x264, e.g. to patch an episode whose segments were all built with x264
@@ -156,15 +160,27 @@ def build(beat, vo, vo_s, spec):
         chains.append(ch)
     cat = "".join(f"[v{i}]" for i in range(len(vs)))
     ov = overlay_filter(beat, spec.get("text"), dur)
+    cta = bool(spec.get("cta")) and CTA_WEBM.exists()
     chains.append(f"{cat}concat=n={len(vs)}:v=1:a=0" + (f",{ov}" if ov else "")
                   + ("" if "@" in vs[0] else ",fade=t=in:st=0:d=0.25")   # no fade inside a continuing render
-                  + f",trim=duration={dur:.3f}[vout]")
+                  + f",trim=duration={dur:.3f}" + ("[vbase]" if cta else "[vout]"))
     a0 = len(vs)
     for k in vo:
         args += ["-i", str(EP / "vo" / f"{NAME}_{k:03d}.wav")]
     acat = "".join(f"[{a0 + j}:a]" for j in range(len(vo)))
     chains.append(f"{acat}concat=n={len(vo)}:v=0:a=1,aresample=48000,aformat=channel_layouts=stereo,"
-                  f"apad=whole_dur={dur:.3f}[aout]")
+                  f"apad=whole_dur={dur:.3f}" + ("[vo]" if cta else "[aout]"))
+    if cta:   # subscribe banner (tools/assets, from remotion/src/templates/SubscribeCTA.tsx) + mouse clicks
+        c = a0 + len(vo)
+        args += ["-c:v", "libvpx", "-i", str(CTA_WEBM), "-i", str(CTA_CLICK)]
+        chains.append(f"[{c}:v]format=yuva420p,setpts=PTS-STARTPTS+{CTA_AT}/TB[cta];"
+                      f"[vbase][cta]overlay=x=60:y=H-h-70:eof_action=pass,format=yuv420p[vout]")
+        ks = "".join(f"[k{i}]" for i in range(len(CTA_CLICKS)))
+        chains.append(f"[{c + 1}:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.5,asplit={len(CTA_CLICKS)}{ks};"
+                      + ";".join(f"[k{i}]adelay={int((CTA_AT + t) * 1000)}:all=1[kd{i}]" for i, t in enumerate(CTA_CLICKS))
+                      + f";[vo]{''.join(f'[kd{i}]' for i in range(len(CTA_CLICKS)))}amix=inputs={1 + len(CTA_CLICKS)}:normalize=0:duration=first[aout]")
+        if dur < CTA_AT + 5:
+            print(f"WARN {beat}: beat {dur:.1f}s is shorter than the subscribe banner ({CTA_AT + 5:.1f}s)", flush=True)
     out = SEGS / f"{beat}.mp4"
     run(["ffmpeg", "-y", "-loglevel", "error", *args, "-filter_complex", ";".join(chains),
          "-map", "[vout]", "-map", "[aout]", "-t", f"{dur:.3f}", "-r", str(FPS),

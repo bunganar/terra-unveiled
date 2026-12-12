@@ -8,7 +8,8 @@ Beat block in script.md:
 Tags: [FOOTAGE: ID ...] -> plan v = [ID] ("A01+D01f" -> two clips); [2D: ...] / [3D: ...] -> v = ["r:renders/remotion/epNNN-b7.mp4"] (one Remotion
 composition per beat, length = that beat's VO, see tools/vo_timing.py). ON SCREEN text: `lower third "A — B"` ->
 ["lower", A, B]; `date "X"` -> ["date", X]; `quote "X" — who` -> ["quote", X, who]; anything else stays in shots.md only
-(drawn by the Remotion scene, or a note). Lines starting with ">>" are notes, never spoken.
+(drawn by the Remotion scene, or a note). `[CTA]` = subscribe banner over the beat (one per episode,
+after the biggest payoff). Lines starting with ">>" are notes, never spoken.
 """
 import json
 import re
@@ -50,6 +51,8 @@ for i, b in enumerate(beats, 1):
         elif head == "STILL":
             kind, desc = "STILL", body
             spec["v"] = body.split()[0].split("+")      # "S04+V05b": a still shares a long beat with a clip (still <= 6 s)
+        elif head == "CTA":                              # subscribe banner over this beat (rough_cut.py)
+            spec["cta"] = 1
         elif head == "ON SCREEN":
             onscreen = body
             m = re.match(r'lower third "([^"]+)"', body)

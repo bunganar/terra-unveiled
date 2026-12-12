@@ -56,3 +56,7 @@ Through cinematic footage, scientific discoveries, immersive storytelling, and o
 Subscribe to Terra Unveiled and explore the extraordinary story of our planet.
 The Earth Holds More Secrets.
 ```
+
+## Subscribe banner (from EP010, owner 2026-12-13)
+
+Every episode: one `[CTA]` tag in script.md on a footage beat of at least 6 s right after the biggest payoff (about two thirds in). rough_cut.py lays `tools/assets/subscribe_cta.webm` (5 s, transparent, TERRA UNVEILED + @TerraUnveiledFilms, SUBSCRIBE click then bell) over it with two mouse clicks. Re-render the asset with `cd remotion && npx remotion render src/index.ts subscribe-cta ../tools/assets/subscribe_cta.webm --codec=vp8 --image-format=png --pixel-format=yuva420p`. Never a fake subscriber count.

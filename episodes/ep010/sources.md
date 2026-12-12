@@ -106,6 +106,10 @@ Each still shares its beat with a clip (still ≤ 6 s), never two stills in a ro
 
 None. All graphics are 2D Remotion scenes (`remotion/src/ep010/scenes.tsx`).
 
+## Subscribe banner
+
+B36 `[CTA]`: banner drawn in Remotion (`remotion/src/templates/SubscribeCTA.tsx`, layout after Mixkit template 302); mouse-click sound `tools/assets/click.wav` from the Mixkit template "YouTube channel banner with buttons" (302), Mixkit License, supplied by the owner 2026-12-13.
+
 ## Music
 
 Kevin MacLeod (incompetech.com), CC BY 4.0.

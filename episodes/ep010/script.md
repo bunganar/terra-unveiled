@@ -197,7 +197,7 @@ The waves were real too. But waves and fire hit hardest near the Gulf. The extin
 **B35** `[2D: ep010-b35-answer]` `[ON SCREEN: card C comes forward · "darkness and cooling" · source Schulte et al. 2010, Science (41 authors)]`
 In twenty ten, forty-one scientists reviewed the evidence together. One debris layer, tied to Chicxulub, lies all over the world, at the exact moment the extinctions begin. Their answer was C. The impact triggered the mass extinction through darkness and cooling. [25]
 
-**B36** `[FOOTAGE: X22a — sun dimmed behind dark clouds]`
+**B36** `[FOOTAGE: X22a — sun dimmed behind dark clouds]` `[CTA]`
 Dust, sulfur gas and soot filled the sky. Sunlight could not reach the ground, temperatures fell, and plants stopped making food. [24]
 
 **B37** `[2D: ep010-b37-anhydrite]` `[ON SCREEN: layer of anhydrite (calcium sulphate) under the Yucatán · arrow "sulfur to the stratosphere" · "acid rain 5–10 years"]`
