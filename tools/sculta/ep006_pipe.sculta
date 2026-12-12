@@ -1,0 +1,7 @@
+units("m")
+soil = box(60, 30, 40, at=(0, 24, -5)) | mat("soil", color=(0.30, 0.26, 0.21), roughness=0.95)
+bore = pipe(9.0, 8.6, 30) | rot(0, 90, 0) | move(-16, 0, -10) | mat("lining", color=(0.55, 0.56, 0.56), roughness=0.75)
+shield = pipe(8.9, 8.4, 10) | rot(0, 90, 0) | move(4, 0, -10) | mat("shield_steel", color=(0.62, 0.64, 0.66), metallic=0.85, roughness=0.35)
+head = cyl(8.85, 1.2, axis=x, at=(9.6, 0, -10)) | mat("cutter_green", color=(0.20, 0.45, 0.32), metallic=0.3, roughness=0.5)
+casing = cyl(0.7, 36, at=(13, 0, 0)) | mat("well_casing", color=(0.95, 0.55, 0.20), metallic=0.8, roughness=0.4)
+street = box(60, 48, 0.6, at=(0, 15, 15.3)) | mat("asphalt", color=(0.16, 0.17, 0.19), roughness=0.9)

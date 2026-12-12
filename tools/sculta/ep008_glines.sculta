@@ -1,0 +1,6 @@
+units("m")
+wall_l = box(40, 60, 80, at=(-40, 0, 30)) | mat("rock", color=(0.30, 0.29, 0.26), roughness=0.95)
+wall_r = box(40, 60, 80, at=(40, 0, 30)) | mat("rock", color=(0.30, 0.29, 0.26), roughness=0.95)
+dam = box(40, 10, 64, at=(0, 0, 32)) | cut(box(12, 14, 22, at=(-10, 0, 59))) | cut(box(12, 14, 30, at=(10, 0, 62))) | mat("concrete", color=(0.66, 0.66, 0.63), roughness=0.8)
+lake = box(40, 50, 30, at=(0, 32, 15)) | mat("water", color=(0.16, 0.55, 0.58), roughness=0.2, alpha=0.8)
+river = box(40, 80, 2, at=(0, -45, 1)) | mat("water_down", color=(0.20, 0.45, 0.45), roughness=0.3)

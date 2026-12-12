@@ -1,0 +1,7 @@
+units("m")
+street = box(40, 14, 0.6, at=(0, 0, 0.3)) | mat("asphalt", color=(0.16, 0.17, 0.19), roughness=0.9)
+rock = box(40, 14, 30, at=(0, 7.4, -15)) | mat("rock", color=(0.32, 0.30, 0.27), roughness=0.95)
+shaft = pipe(1.6, 1.3, 31) | move(0, 0, -15.2) | mat("shaft_concrete", color=(0.62, 0.62, 0.60), roughness=0.7)
+tunnel = pipe(3.2, 2.9, 40) | rot(0, 90, 0) | move(0, 0, -30) | mat("tunnel_concrete", color=(0.55, 0.56, 0.56), roughness=0.75)
+water = cyl(2.7, 39.6, axis=x) | scale(1, 1, 0.55) | move(0, 0, -31.2) | mat("water", color=(0.21, 0.84, 0.82), roughness=0.2, alpha=0.85)
+grate = cyl(1.65, 0.12, at=(0, 0, 0.66)) | mat("grate", color=(0.25, 0.25, 0.27), metallic=0.9, roughness=0.4)

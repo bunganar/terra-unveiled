@@ -1,0 +1,44 @@
+# secrets (never commit)
+.venv/
+*.key
+youtube_api_key.txt
+.env
+
+# voice clone reference: never commit
+voice/
+
+# heavy generated or downloaded media (stays on the laptop)
+**/renders/
+**/frames_*/
+episodes/*/vo/
+episodes/*/footage/
+episodes/*/edit/segs/
+episodes/*/edit/*.mp4
+episodes/*/upload/
+episodes/*/qc/
+episodes/*/sources_pdf/
+episodes/_test/
+library/footage/
+music/
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.mpeg
+*.mkv
+*.blend
+*.blend1
+*.png
+*.jpeg
+*.jpg
+*.log
+
+# tooling
+remotion/node_modules/
+remotion/out/
+__pycache__/
+research/roadmap/cache/
+
+# Natural Earth data (public domain, 44 MB; re-download: see SETUP.md)
+remotion/public/ne/
+remotion/public/maplibre/
