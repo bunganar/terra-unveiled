@@ -42,3 +42,4 @@ research/roadmap/cache/
 # Natural Earth data (public domain, 44 MB; re-download: see SETUP.md)
 remotion/public/ne/
 remotion/public/maplibre/
+!tools/assets/*.wav
