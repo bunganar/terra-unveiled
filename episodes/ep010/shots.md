@@ -3,9 +3,9 @@
 | Beat | Type | Shot |
 |---|---|---|
 | B1 | FOOTAGE | X01a — Progreso beach and coast, aerial, Yucatán — on screen: slow push-in |
-| B2 | STILL | S01 — NASA shaded relief of the Yucatán, the Chicxulub ring — on screen: lower third "Chicxulub crater — Yucatán Peninsula, Mexico" |
+| B2 | STILL | S01+X10c — NASA shaded relief of the Yucatán (Chicxulub ring), then Gulf waves — on screen: lower third "Chicxulub crater — Yucatán Peninsula, Mexico" |
 | B2a | FOOTAGE | X24a — Gulf waves from above |
-| B2b | FOOTAGE | X04b — a cenote seen from above, Yucatán jungle |
+| B2b | FOOTAGE | X04b — a sinkhole in the jungle from above (illustrative, location not stated) |
 | B3 | 2D | ep010-b3-stakes — on screen: big "75%" / "of species gone" / "90% of ocean plankton" |
 | B4 | FOOTAGE | X08a — Gulf shore, drone, Florida |
 | B5 | 2D | ep010-b5-loops — on screen: three questions appear one by one |
@@ -15,7 +15,7 @@
 | B7a | 2D | ep010-b7a-world — on screen: "THE LOST WORLD" · dinosaurs on land · plesiosaurs up to 13 m in the seas · plankton |
 | B8 | 2D | ep010-b8-iridium — on screen: three bars: Italy 30×, Denmark 160×, New Zealand 20× · label "iridium above background" |
 | B8a | FOOTAGE | X23b — a geologist studies layered rock |
-| B9 | STILL | S02 — the K-Pg boundary layer, Trinidad Lake State Park, Colorado — on screen: lower third "The boundary layer — Trinidad Lake State Park, Colorado" |
+| B9 | STILL | S02+X23c — the K-Pg boundary layer, Trinidad Lake State Park, Colorado; then a geologist at a rock face — on screen: lower third "The boundary layer — Trinidad Lake State Park, Colorado" |
 | B10 | 2D | ep010-b10-hypothesis — on screen: card "A large asteroid hit the Earth" · sub "estimated diameter 10 ± 4 km (about 6 miles)" · source Alvarez et al. 1980, Science |
 | B10a | FOOTAGE | X22b — dark clouds over the sun |
 | B11 | FOOTAGE | X21a — night sky, meteors |
@@ -23,7 +23,7 @@
 | B12 | FOOTAGE | X10a — Gulf of Mexico at sunset |
 | B13 | 2D | ep010-b13-thickness — on screen: map of the Gulf and Caribbean; Colorado/New Mexico "about 1 cm", Haiti "about 0.5 m"; arrow "thicker = closer" |
 | B14 | FOOTAGE | X23a — a geologist inspects a rock face |
-| B14a | STILL | S03 — the boundary layer at Trinidad Lake, close view |
+| B14a | STILL | S03+X18c — the boundary layer at Trinidad Lake, second view; then fossil bones (illustrative) |
 | B14b | 2D | ep010-b14b-compare — on screen: two columns, "Colorado / New Mexico: about 1 cm" vs "Haiti: about 46 cm" · "about 46 times thicker" |
 | B15 | 2D | ep010-b15-spherules — on screen: close-up drawing: glass spherules, about 1 mm; shocked quartz grain with crossing lines · label "only made by an impact" |
 | B15a | 2D | ep010-b15a-crust — on screen: spherules "about 1 mm, up to 10 mm" · "made from continental crust" · strike-out "oceanic crust?" |
@@ -36,10 +36,10 @@
 | B20 | 2D | ep010-b20-match — on screen: two samples side by side, "Haiti glass" = "Chicxulub melt rock" · "same age, same chemistry" |
 | B20a | FOOTAGE | X05c — a cenote from above, jungle edge |
 | B20b | 2D | ep010-b20b-cenotes — on screen: Yucatán map, buried crater rim, groundwater arrows deflected around it, cenote dots forming an arc · "a ring of cenotes outlines the crater" |
-| B20c | STILL | S01b — NASA radar relief, the trough |
+| B20c | STILL | S04+X05d — Landsat 8 view of the Chicxulub area (O.V.E.R.V.I.E.W.); then cenote water |
 | B21 | FOOTAGE | X05a — emerald cenote, Yucatán |
 | B22 | 2D | ep010-b22-energy — on screen: big "100,000,000 megatons" · sub "of TNT, estimated" |
-| B22a | 2D | ep010-b22a-scale — on screen: an asteroid about 6 miles wide next to Mount Everest for scale · "estimated" |
+| B22a | 2D | ep010-b22a-scale — on screen: big "about 10 km" · sub "estimated width of the asteroid (about 6 miles, ± 4 km)" |
 | B22b | 2D | ep010-b22b-debris — on screen: big "10,000+ km³" · sub "of debris thrown out of the crater" |
 | B23 | FOOTAGE | X15a — wildfire at night, aerial |
 | B24 | 2D | ep010-b24-blast — on screen: map, rings from Chicxulub: 900 km, 1,500 km, 1,800 km · label "air-blast damage, estimated range" |
