@@ -1,0 +1,440 @@
+{
+ "B1": {
+  "v": [
+   "X01a"
+  ]
+ },
+ "B2": {
+  "v": [
+   "S01"
+  ],
+  "text": [
+   "lower",
+   "Chicxulub crater",
+   "Yucatán Peninsula, Mexico"
+  ]
+ },
+ "B2a": {
+  "v": [
+   "X24a"
+  ]
+ },
+ "B2b": {
+  "v": [
+   "X04b"
+  ]
+ },
+ "B3": {
+  "v": [
+   "r:renders/remotion/ep010-b3.mp4"
+  ]
+ },
+ "B4": {
+  "v": [
+   "X08a"
+  ]
+ },
+ "B5": {
+  "v": [
+   "r:renders/remotion/ep010-b5.mp4"
+  ]
+ },
+ "B6": {
+  "v": [
+   "r:renders/remotion/ep010-b6.mp4"
+  ]
+ },
+ "B6a": {
+  "v": [
+   "X10b"
+  ]
+ },
+ "B7": {
+  "v": [
+   "X18a"
+  ]
+ },
+ "B7a": {
+  "v": [
+   "r:renders/remotion/ep010-b7a.mp4"
+  ]
+ },
+ "B8": {
+  "v": [
+   "r:renders/remotion/ep010-b8.mp4"
+  ]
+ },
+ "B8a": {
+  "v": [
+   "X23b"
+  ]
+ },
+ "B9": {
+  "v": [
+   "S02"
+  ],
+  "text": [
+   "lower",
+   "The boundary layer",
+   "Trinidad Lake State Park, Colorado"
+  ]
+ },
+ "B10": {
+  "v": [
+   "r:renders/remotion/ep010-b10.mp4"
+  ]
+ },
+ "B10a": {
+  "v": [
+   "X22b"
+  ]
+ },
+ "B11": {
+  "v": [
+   "X21a"
+  ]
+ },
+ "B11a": {
+  "v": [
+   "X18b"
+  ]
+ },
+ "B12": {
+  "v": [
+   "X10a"
+  ]
+ },
+ "B13": {
+  "v": [
+   "r:renders/remotion/ep010-b13.mp4"
+  ]
+ },
+ "B14": {
+  "v": [
+   "X23a"
+  ]
+ },
+ "B14a": {
+  "v": [
+   "S03"
+  ]
+ },
+ "B14b": {
+  "v": [
+   "r:renders/remotion/ep010-b14b.mp4"
+  ]
+ },
+ "B15": {
+  "v": [
+   "r:renders/remotion/ep010-b15.mp4"
+  ]
+ },
+ "B15a": {
+  "v": [
+   "r:renders/remotion/ep010-b15a.mp4"
+  ]
+ },
+ "B15b": {
+  "v": [
+   "r:renders/remotion/ep010-b15b.mp4"
+  ]
+ },
+ "B16": {
+  "v": [
+   "X02a"
+  ]
+ },
+ "B16a": {
+  "v": [
+   "X02b"
+  ]
+ },
+ "B17": {
+  "v": [
+   "r:renders/remotion/ep010-b17.mp4"
+  ]
+ },
+ "B18": {
+  "v": [
+   "r:renders/remotion/ep010-b18.mp4"
+  ],
+  "text": [
+   "date",
+   "1991"
+  ]
+ },
+ "B19": {
+  "v": [
+   "X04a"
+  ]
+ },
+ "B20": {
+  "v": [
+   "r:renders/remotion/ep010-b20.mp4"
+  ]
+ },
+ "B20a": {
+  "v": [
+   "X05c"
+  ]
+ },
+ "B20b": {
+  "v": [
+   "r:renders/remotion/ep010-b20b.mp4"
+  ]
+ },
+ "B20c": {
+  "v": [
+   "S01b"
+  ]
+ },
+ "B21": {
+  "v": [
+   "X05a"
+  ]
+ },
+ "B22": {
+  "v": [
+   "r:renders/remotion/ep010-b22.mp4"
+  ]
+ },
+ "B22a": {
+  "v": [
+   "r:renders/remotion/ep010-b22a.mp4"
+  ]
+ },
+ "B22b": {
+  "v": [
+   "r:renders/remotion/ep010-b22b.mp4"
+  ]
+ },
+ "B23": {
+  "v": [
+   "X15a"
+  ]
+ },
+ "B24": {
+  "v": [
+   "r:renders/remotion/ep010-b24.mp4"
+  ]
+ },
+ "B25": {
+  "v": [
+   "X03a"
+  ]
+ },
+ "B26": {
+  "v": [
+   "r:renders/remotion/ep010-b26.mp4"
+  ]
+ },
+ "B26a": {
+  "v": [
+   "X16b"
+  ]
+ },
+ "B26b": {
+  "v": [
+   "r:renders/remotion/ep010-b26b.mp4"
+  ]
+ },
+ "B27": {
+  "v": [
+   "X12a"
+  ]
+ },
+ "B28": {
+  "v": [
+   "r:renders/remotion/ep010-b28.mp4"
+  ]
+ },
+ "B29": {
+  "v": [
+   "X11a"
+  ]
+ },
+ "B30": {
+  "v": [
+   "X09a"
+  ]
+ },
+ "B31": {
+  "v": [
+   "r:renders/remotion/ep010-b31.mp4"
+  ]
+ },
+ "B31a": {
+  "v": [
+   "X11b"
+  ]
+ },
+ "B32": {
+  "v": [
+   "r:renders/remotion/ep010-b32.mp4"
+  ]
+ },
+ "B32a": {
+  "v": [
+   "X12b"
+  ]
+ },
+ "B33": {
+  "v": [
+   "X14a"
+  ]
+ },
+ "B34": {
+  "v": [
+   "X13a"
+  ]
+ },
+ "B35": {
+  "v": [
+   "r:renders/remotion/ep010-b35.mp4"
+  ]
+ },
+ "B36": {
+  "v": [
+   "X22a"
+  ]
+ },
+ "B37": {
+  "v": [
+   "r:renders/remotion/ep010-b37.mp4"
+  ]
+ },
+ "B37a": {
+  "v": [
+   "X13b"
+  ]
+ },
+ "B38": {
+  "v": [
+   "X16a"
+  ]
+ },
+ "B39": {
+  "v": [
+   "r:renders/remotion/ep010-b39.mp4"
+  ]
+ },
+ "B40": {
+  "v": [
+   "X19a"
+  ]
+ },
+ "B40a": {
+  "v": [
+   "r:renders/remotion/ep010-b40a.mp4"
+  ]
+ },
+ "B41": {
+  "v": [
+   "X01b"
+  ]
+ },
+ "B41a": {
+  "v": [
+   "X09b"
+  ]
+ },
+ "B42": {
+  "v": [
+   "r:renders/remotion/ep010-b42.mp4"
+  ],
+  "text": [
+   "date",
+   "April 5 – May 31, 2016"
+  ]
+ },
+ "B42a": {
+  "v": [
+   "X07b"
+  ]
+ },
+ "B43": {
+  "v": [
+   "r:renders/remotion/ep010-b43.mp4"
+  ]
+ },
+ "B44": {
+  "v": [
+   "X07a"
+  ]
+ },
+ "B44a": {
+  "v": [
+   "r:renders/remotion/ep010-b44a.mp4"
+  ]
+ },
+ "B44b": {
+  "v": [
+   "X05b"
+  ]
+ },
+ "B45": {
+  "v": [
+   "X21b"
+  ]
+ },
+ "B46": {
+  "v": [
+   "r:renders/remotion/ep010-b46.mp4"
+  ]
+ },
+ "B47": {
+  "v": [
+   "r:renders/remotion/ep010-b47.mp4"
+  ]
+ },
+ "B48": {
+  "v": [
+   "X06a"
+  ]
+ },
+ "B48a": {
+  "v": [
+   "r:renders/remotion/ep010-b48a.mp4"
+  ]
+ },
+ "B49": {
+  "v": [
+   "N01a"
+  ],
+  "text": [
+   "lower",
+   "NASA DART",
+   "September 26, 2022"
+  ]
+ },
+ "B50": {
+  "v": [
+   "X17a"
+  ]
+ },
+ "B51": {
+  "v": [
+   "r:renders/remotion/ep010-b51.mp4"
+  ]
+ },
+ "B51a": {
+  "v": [
+   "X04c"
+  ]
+ },
+ "B52": {
+  "v": [
+   "X20a"
+  ]
+ },
+ "B52a": {
+  "v": [
+   "X17b"
+  ]
+ },
+ "B53": {
+  "v": [
+   "X01c"
+  ]
+ }
+}
