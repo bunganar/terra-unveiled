@@ -205,9 +205,11 @@ if QUEUE:
         rem = WORK / "remotion"; cache = R / "_cache/node" / "node_modules.tar"
         lock = (rem / "package-lock.json").read_bytes() if (rem / "package-lock.json").exists() else b""
         stamp = cache.with_suffix(".lock")
-        if cache.exists() and stamp.exists() and stamp.read_bytes() == lock:
-            subprocess.run(["tar", "-xf", str(cache), "-C", str(rem)], check=True)
-        else:
+        ok = cache.exists() and stamp.exists() and stamp.read_bytes() == lock
+        if ok and subprocess.run(["tar", "-xf", str(cache), "-C", str(rem)]).returncode != 0:
+            print("node_modules cache unreadable: npm ci and a fresh cache")   # 2026-12-13: tar exit 2 on Drive
+            shutil.rmtree(rem / "node_modules", ignore_errors=True); ok = False
+        if not ok:
             sh("npm install", ["npm", "ci", "--no-audit", "--no-fund"], cwd=rem)
             cache.parent.mkdir(parents=True, exist_ok=True)
             subprocess.run(["tar", "-cf", str(cache), "node_modules"], cwd=rem, check=True); stamp.write_bytes(lock)
